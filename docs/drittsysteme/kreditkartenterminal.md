@@ -8,6 +8,8 @@ In vier Schritten verknüpfst du ein Verifone UX700 mit deinem eCarUp Konto und 
 
 :::info Nur Schweiz
 Kartenterminals sind aktuell nur in der Schweiz verfügbar und brauchen die eCarUp Premium Lizenz.
+
+Für ein unverbindliches Angebot kontaktiere unseren Verkauf: [sales@ecarup.com](mailto:sales@ecarup.com)
 :::
 
 ![Einsatzvarianten: Standalone-Terminal für mehrere Ladepunkte oder in eine DC-Ladestation integriert](/img/drittsysteme-kreditkartenterminal/01.png)
@@ -40,6 +42,7 @@ Das Terminal lässt sich auch direkt in eine DC-Ladestation einbauen. Geprüft w
 - EVTEC
 - Alpitronic
 - Siemens
+- Evbee
 
 Der Einbau erfolgt bauseits. Kläre ihn vorab mit dem Hersteller oder deinem Installationspartner. Die Verknüpfung mit eCarUp läuft danach genau wie unten beschrieben.
 
@@ -72,7 +75,7 @@ Klicke danach auf **Registrieren**.
 
 Das Terminal erscheint in der Liste mit Status **Online**. In der Spalte **Angebot** steht noch „Nichts zugeordnet". Klicke unter **Bearbeiten** auf die drei Punkte und wähle **Angebot zuordnen**.
 
-![Liste der Kartenterminals mit geöffnetem Menü: Angebot zuordnen, Admin-PIN anzeigen, Terminal entfernen](/img/drittsysteme-kreditkartenterminal/05.png)
+![Liste der Kartenterminals mit geöffnetem Menü: Angebot zuordnen, Ladepunkt-Nummern, Admin-PIN anzeigen, Terminal entfernen](/img/drittsysteme-kreditkartenterminal/05.png)
 
 Wähle, welche Ladepunkte das Terminal anbieten soll:
 
@@ -84,10 +87,19 @@ Wähle die Gruppe oder Station aus der Liste und klicke auf **Speichern**.
 
 ![Dialog Angebot zuordnen mit ausgewählter Stationsgruppe](/img/drittsysteme-kreditkartenterminal/06.png)
 
-### 4. Was Fahrer am Terminal sehen
+### 4. Ladepunkte zuordnen
+
+Damit Fahrer am Terminal den richtigen Ladepunkt wählen, gibst du jedem Ladepunkt eine Nummer. Klicke unter **Bearbeiten** auf die drei Punkte und wähle **Ladepunkt-Nummern**. Übernimm am besten die Nummern, die vor Ort schon stehen, zum Beispiel „U1-14", oder markiere die Ladepunkte, zum Beispiel mit Klebern.
+
+Eine Nummer hat 1 bis 8 Buchstaben oder Ziffern, dazwischen ein Leerzeichen, `-` oder `.`, zum Beispiel „12", „U1-14", „B 04" oder „2.08". Klicke danach auf **Speichern**.
+
+![Dialog Ladepunkt-Nummern mit einer Nummer pro Ladepunkt](/img/drittsysteme-kreditkartenterminal/08.png)
+
+#### Was Fahrer am Terminal sehen
 
 - Das Terminal bietet nur öffentliche Ladepunkte an. Fahrer, die am Terminal bezahlen, haben kein eCarUp Konto und können eingeschränkte oder private Ladepunkte nicht freischalten.
-- Pro Seite zeigt das Terminal 3 Ladepunkte. Gibt es mehr, tippen Fahrer auf „Weitere Ladepunkte".
+- Bei bis zu vier Ladepunkten tippen Fahrer den Ladepunkt direkt an.
+- Pro Seite zeigt das Terminal 4 Ladepunkte. Gibt es mehr, tippen Fahrer auf „Weitere Ladepunkte".
 - Ladepunkte mit angestecktem Auto stehen zuerst, dann besetzte, dann freie.
 
 ## Kontrolle
@@ -98,5 +110,6 @@ Die Verknüpfung hat geklappt, wenn das Terminal in der Liste mit Status **Onlin
 
 Über die drei Punkte unter **Bearbeiten** erreichst du später auch:
 
+- **Ladepunkt-Nummern:** die Nummern der Ladepunkte ändern, siehe Schritt 4
 - **Admin-PIN anzeigen:** die PIN für das Admin-Menü am Terminal
 - **Terminal entfernen:** löst die Verknüpfung. Die PIN eines entfernten Terminals bekommst du beim eCarUp Support.
