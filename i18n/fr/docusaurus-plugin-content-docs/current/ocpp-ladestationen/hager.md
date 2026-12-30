@@ -1,7 +1,7 @@
 ---
 title: 'Hager'
 slug: '/ocpp-ladestationen/hager'
-description: 'Guide d''intégration backend'
+description: 'Guide d''intégration au backend'
 sidebar_label: 'Hager'
 ---
 <Kacheln min="11rem">
@@ -14,57 +14,57 @@ sidebar_label: 'Hager'
 
 </Kacheln>
 
-## Guide d'intégration backend
+## Guide d'intégration au backend
 
-Les bornes de recharge Hager peuvent être intégrées en quelques étapes au système de décompte eCarUp. Une fois installées dans ton compte, tu peux définir toi-même, sans complication, les conditions d'utilisation de tes bornes (tarifs, utilisateurs, plages horaires disponibles, etc.). Tu décides qui peut recharger, quand et à quel tarif. 
+Les bornes Hager peuvent être intégrées en quelques étapes dans le système de décompte eCarUp. Une fois installées dans votre compte, vous pouvez définir vous-même, en toute simplicité, les conditions d'utilisation de vos bornes (prix, utilisateurs, horaires de disponibilité, etc.). Vous décidez qui peut recharger, quand et à quel prix. 
 
 - Prérequis pour l'[intégration via OCPP](/stationsbetreiber/inbetriebnahme-ocpp-station)
 
 - Configuration dans le [portail web pour exploitants de bornes](/stationsbetreiber/webportal)
 
-- Découvre ici-même davantage sur nos [fonctions Premium](/funktionen)
+- Découvrez ici nos [fonctions Premium](/funktionen)
 
 ### Intégration de bornes OCPP
 
-1.  Assure-toi que tes bornes de recharge sont installées et que ton PC ou ton téléphone portable est connecté au même réseau que la borne de recharge.
+1.  Assurez-vous que vos bornes de recharge sont installées et que votre PC ou votre téléphone est connecté au même réseau que la borne de recharge.
 
-2.  Ouvre le [portail web d'eCarUp](https://admin.ecarup.com/authentication/login) et connecte-toi avec les données de ton compte.
+2.  Ouvrez le [portail web d'eCarUp](https://admin.ecarup.com/authentication/login) et connectez-vous avec les données de votre compte.
 
-3.  Dans le menu à gauche, clique sur l'onglet « Stations » (Stationen).
+3.  Dans le menu de gauche, cliquez sur l'onglet « Bornes » ("Stationen").
 
-4.  Sélectionne l'onglet « OCPP ».
+4.  Sélectionnez l'onglet « OCPP » ("OCPP").
 
-5.  Copie l'URL dans le presse-papiers.
+5.  Copiez l'URL dans le presse-papiers.
 
-    1.  Lien ws sans Basic Auth : testé et fonctionne
+    1.  Lien ws sans Basic Auth : testé et fonctionnel
 
-    2.  wss sans Basic Auth : testé et fonctionne
+    2.  wss sans Basic Auth : testé et fonctionnel
 
-    3.  wss avec Basic Auth : testé et fonctionne
+    3.  wss avec Basic Auth : testé et fonctionnel
 
-6.  Va sur l'interface web de la borne souhaitée et colle l'URL copiée.
+6.  Accédez à l'interface web de la borne souhaitée et collez-y l'URL copiée.
 
 ## Intégration de la Hager witty park 2
 
-- version de firmware testée : V1.1.0.11
+- Version de firmware testée : V1.1.0.11
 
-1.  Connecte-toi à la borne Hager via LAN ou WLAN (les détails de la connexion figurent dans les instructions d'installation).
+1.  Connectez-vous à la borne Hager via LAN ou Wi-Fi (les détails de la connexion figurent dans les instructions d'installation)
 
-2.  Masque de connexion (les données de connexion nécessaires figurent également dans les instructions d'installation).
+2.  Masque de connexion (les identifiants de connexion requis figurent également dans les instructions d'installation.)
 
-3.  Comme pour l'intégration de la Hager witty pro, tu peux saisir ton URL eCarUp de la même manière. [Lien](/ocpp-ladestationen/hager#intégration-de-la-hager-witty-pro)
+3.  Comme pour l'intégration de la Hager witty pro, vous pouvez saisir votre URL eCarUp de la même manière. [Lien](/ocpp-ladestationen/hager#intégration-de-la-hager-witty-pro)
 
-4\. Si tu souhaites encore personnaliser l'écran, tu peux le faire sous « Bornes de recharge » (Ladestationen), puis sous « Écran » (Bildschirm). 
+4\. Si vous souhaitez encore personnaliser l'écran, vous pouvez le faire sous « Bornes de recharge » ("Ladestationen"), puis sous « Écran » ("Bildschirm"). 
 
 ![Hager – Figure 4](/img/ocpp-ladestationen-hager/04.png)
 
-5. Astuce : tu peux faire projeter les codes QR directement sur l'écran de la borne via OCPP. 
+5. Astuce : vous pouvez faire afficher les codes QR directement sur l'écran de la borne via OCPP. 
 
-- Au moyen de ChangeConfiguration via l'outil de maintenance, tu peux envoyer la commande suivante :
+- À l'aide de ChangeConfiguration dans l'outil de maintenance, vous pouvez envoyer la commande suivante :
 
 \[2, "b1a70001-6e37-b9a9-d242-a5f2e0ab6860", "ChangeConfiguration", &#123;"key":"HagerQrCodeURL1","value":"[https://admin.ecarup.com/instant-payment?serial=I3M264mupkyqFp4fu21QTqZeY](https://admin.ecarup.com/instant-payment?serial=I3M264mupkyqFp4fu21QTqZeY)"&#125;\]
 
-- Tu trouveras ici comment obtenir l'URL : [Lien](/stationsbetreiber/qr-code)
+- Pour savoir comment obtenir l'URL, consultez cette page : [Lien](/stationsbetreiber/qr-code)
 
 - Tout sur l'outil de maintenance ici : [Lien](/funktionen/wartung)
 
@@ -78,21 +78,21 @@ Exemple :
 
 - XVL122SCH et XVL122CCH
 
-- version de firmware testée : V1.1.5.3
+- Version de firmware testée : V1.1.5.3
 
-1.  Connecte-toi à la borne Hager via LAN ou WLAN (les détails de la connexion figurent dans les instructions d'installation).
+1.  Connectez-vous à la borne Hager via LAN ou Wi-Fi (les détails de la connexion figurent dans les instructions d'installation)
 
-2.  Masque de connexion (les données de connexion nécessaires figurent également dans les instructions d'installation).
+2.  Masque de connexion (les identifiants de connexion requis figurent également dans les instructions d'installation.).
 
-3.  Sous l'option de menu Charging Station, tu peux régler la connexion souhaitée. 
+3.  Sous le point de menu Charging Station, vous pouvez configurer la connexion souhaitée. 
 
-4\. Sous Access Management, le Charge Point Operator peut être ajouté. 
+4\. Sous Access Management, vous pouvez ajouter le Charge Point Operator. 
 
-5\. Serveur OCPP : l'URL de ton compte, p. ex. wss://www.ecarup.com/api/Ocpp16/D037xxxxxxxxxx
+5\. Serveur OCPP : l'URL de votre compte, p. ex.    wss://www.ecarup.com/api/Ocpp16/D037xxxxxxxxxx
 
-6\. L'ID du point de recharge (ChargePoint-ID) peut rester sur les valeurs par défaut.
+6\. Le ChargePoint-ID peut être conservé avec les paramètres par défaut.
 
- 7\. Type d'authentification sur Aucun.
+ 7\. Type d'authentification sur Aucun ("Keine").
 
 8\. Enregistrer et redémarrer
 
@@ -100,7 +100,7 @@ Exemple :
 
 ![Hager – Figure 8](/img/ocpp-ladestationen-hager/08.png)
 
-Optionnel : wss + Basic Auth. 
+Facultatif : wss + Basic Auth. 
 
 ![Hager – Figure 9](/img/ocpp-ladestationen-hager/09.png)
 
@@ -108,29 +108,29 @@ Optionnel : wss + Basic Auth.
 
 XEM 520
 
-Important : la version de firmware LLM\_2023\_098 doit être présente. 
+Important : la version de firmware LLM\_2023\_098 doit être installée. 
 
-1.  Connecte-toi au gestionnaire de charge.
+1.  Connectez-vous au gestionnaire de charge
 
-2.  Clique sur l'option de menu Bornes de recharge (Ladestationen).
+2.  Cliquez sur le point de menu « Bornes de recharge » ("Ladestationen")
 
-3.  Recherche la borne de recharge et configure l'appartenance de phase.
+3.  Recherchez la borne de recharge et configurez l'affectation des phases
 
-4.  Va sur Borne de recharge (Ladestation), active Exploitant de la borne de recharge CPO (Ladestationsbetreiber CPO), puis clique sur Paramètres (Einstellungen).
+4.  Accédez à « Borne de recharge » ("Ladestation"), activez « Exploitant de borne de recharge CPO » ("Ladestationsbetreiber CPO"), puis cliquez sur « Paramètres » ("Einstellungen").
 
 ![Hager – Figure 10](/img/ocpp-ladestationen-hager/10.png)
 
-5\. Sélectionne eCarUp dans la liste et ajoute ton ID eCarUp (pas l'URL entière).
+5\. Sélectionnez eCarUp dans la liste et ajoutez votre ID eCarUp. (pas l'URL complète)
 
 p. ex. (ws://www.ecarup.com/api/Ocpp16/) D037xxxxxxxxxx
 
-Clique ensuite sur Suivant (weiter). 
+puis cliquez également sur « Suivant » ("weiter"). 
 
 ![Hager – Figure 11](/img/ocpp-ladestationen-hager/11.png)
 
-6. Ajoute le numéro de série de la borne de recharge dans le champ OCPP ID. 
+6. Ajoutez le numéro de série de la borne de recharge dans le champ OCPP ID. 
 
-7\. Clique maintenant sur Se connecter au serveur CPO (Verbinden zum CPO Server).
+7\. Cliquez maintenant sur « Connecter au serveur CPO » ("Verbinden zum CPO Server").
 
 8\. La borne redémarre. 
 
@@ -147,9 +147,9 @@ Contrôle final
 
 - XVL122S et XVL122C
 
-- version de firmware testée : V1.1.1.6
+- Version de firmware testée : V1.1.1.6
 
-- Installe pour cela l'application Hager Charge
+- Installez pour cela l'application Hager Charge
 
 </div>
 <div className="col col--6 text--center">
@@ -159,7 +159,7 @@ Contrôle final
 </div>
 </div>
 
-1.  ### Activer le couplage
+1.  ### Activer l'appairage
 
 ![Hager – Figure 15](/img/ocpp-ladestationen-hager/15.png)
 
@@ -167,7 +167,7 @@ Contrôle final
 
 ![Hager – Figure 16](/img/ocpp-ladestationen-hager/16.png)
 
-Ajoute un réseau à la borne de recharge
+Ajoutez un réseau à la borne de recharge
 
 ### 3.
 
@@ -189,9 +189,9 @@ Ajoute un réseau à la borne de recharge
 
 ![Hager – Figure 21](/img/ocpp-ladestationen-hager/21.png)
 
-- Ajoute ton URL eCarUp dans le champ d'adresse. 
+- Collez votre URL eCarUp dans le champ d'adresse. 
 
-- OCPP ID : saisis ici le numéro de série de la borne. 
+- OCPP ID : saisissez ici le numéro de série de la borne. 
 
 - Enregistrer. 
 
@@ -199,29 +199,29 @@ Ajoute un réseau à la borne de recharge
 
 - XEV1R22T2
 
-- a été retirée du catalogue par Hager. 
+- a été abandonnée par Hager. 
 
 <Video src="g2omgn1jWo0" title="Vidéo YouTube, guide d'intégration Hager dans le backend eCarUp" />
 
 Guide rapide d'intégration d'une borne Hager dans le backend eCarUp
 
-1.  Connecte-toi à la borne Hager via LAN ou WLAN (les détails de la connexion figurent dans les instructions d'installation).
+1.  Connectez-vous à la borne Hager via LAN ou Wi-Fi (les détails de la connexion figurent dans les instructions d'installation)
 
-2.  Masque de connexion (les données de connexion nécessaires figurent également dans les instructions d'installation).
+2.  Masque de connexion (les identifiants de connexion requis figurent également dans les instructions d'installation.).
 
 - Nom d'utilisateur : admin
 
-- MDP : 1234
+- Mot de passe : 1234
 
-3.  Sous Configuration, tu peux effectuer les réglages LAN et/ou WLAN.
+3.  Sous « Configuration » ("Konfiguration"), vous pouvez effectuer les réglages LAN et/ou Wi-Fi.
 
-4.  Sous Protocole, règle le type sur OCPP et le mode d'autorisation sur OCPP complet. 
+4.  Sous « Protocole » ("Protokoll"), réglez le type sur OCPP et le mode d'autorisation sur « OCPP complet » ("OCPP Voll"). 
 
-5.  Serveur OCPP : l'URL de ton compte, p. ex. ws://www.ecarup.com/api/Ocpp16/D037xxxxxxxxxx
+5.  Serveur OCPP : l'URL de votre compte, p. ex. ws://www.ecarup.com/api/Ocpp16/D037xxxxxxxxxx
 
-6.  L'ID du point de recharge (ChargePoint-ID) peut rester sur les valeurs par défaut. 
+6.  Le ChargePoint-ID peut être conservé avec les paramètres par défaut. 
 
-7.  Type d'authentification sur Aucun.
+7.  Type d'authentification sur Aucun ("Keine").
 
 8.  Enregistrer et redémarrer
 
@@ -229,24 +229,26 @@ Guide rapide d'intégration d'une borne Hager dans le backend eCarUp
 
 ![Hager – Figure 22](/img/ocpp-ladestationen-hager/22.png)
 
-### 3\. Étape : configurer les paramètres WLAN et LAN
+### 3\. Étape : configurer les paramètres Wi-Fi et LAN
 
 ![Hager – Figure 23](/img/ocpp-ladestationen-hager/23.png)
 
-### 4.-7. Étape : saisir et adapter les entrées
+### 4.-7. Étape : saisir et adapter les données
 
 ![Hager – Figure 24](/img/ocpp-ladestationen-hager/24.png)
 
 ### 8\. Étape : enregistrer et redémarrer.
 
-## Réglage avancé via l'outil de maintenance (eCarUp Premium)
+## Paramètres avancés via l'outil de maintenance (eCarUp Premium)
 
-L'intervalle d'envoi des Meter Values peut varier d'une borne à l'autre. Nous recommandons un intervalle de 30 à 60 s. C'est la seule façon pour nous de mieux calculer et afficher la puissance de charge actuelle dans l'application. 
+L'intervalle d'envoi des Meter Values peut varier d'une borne à l'autre. Nous recommandons un intervalle de 30 à 60 s. C'est la seule façon pour nous de mieux calculer et afficher la puissance de recharge actuelle dans l'application. 
 
-Tu peux le modifier comme suit :
+Vous pouvez modifier cela comme suit :
 
 1.  Get Configuration (pour lire ce qui est programmé)
 
 2.  Change Configuration (pour écraser la valeur)
+
+![Hager – Figure 25](/img/ocpp-ladestationen-hager/25.png)
 
 ![Hager – Figure 26](/img/ocpp-ladestationen-hager/26.png)

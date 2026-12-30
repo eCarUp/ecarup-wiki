@@ -8,6 +8,10 @@ sidebar_label: 'Inbetriebnahme OCPP-Station'
 
 ### 1\. Installation der Station
 
+<BildText bildRechts>
+
+![Inbetriebnahme OCPP-Station – Abbildung 1](/img/stationsbetreiber-inbetriebnahme-ocpp-station/01.png)
+
 - Stelle sicher, dass deine Ladestation mit eCarUp kompatibel ist. Eine immer aktuelle Liste findest du unter dieser [Wiki-Seite](/ocpp-ladestationen). 
 
 - Installiere deine Station und nehme diese in Betrieb. Die Stationen müssen eine stabile Internetverbindung haben und der Port 53 (DNS) & Port 80 (oder der auf der Station konfigurierte Port) muss ausgangsseitig offen sein. Die Stationen müssen für eine erfolgreiche Integration mit unseren Servern kommunizieren können. Stelle sicher, dass die Kommunikation nicht blockiert wird (z.B. Firewalls etc.).
@@ -19,7 +23,7 @@ sidebar_label: 'Inbetriebnahme OCPP-Station'
 
 ⚠️Wichtig: Wenn deine Station nicht auf der Liste der kompatiblen Stationen erscheint, nehme bitte mit uns Kontakt auf.
 
-![Inbetriebnahme OCPP-Station – Abbildung 1](/img/stationsbetreiber-inbetriebnahme-ocpp-station/01.png)
+</BildText>
 
 ### 2\. Aktivieren und Registrieren
 

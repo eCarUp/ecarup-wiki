@@ -1,5 +1,6 @@
 import MDXComponents from '@theme-original/MDXComponents';
 import Ablauf, {Schritt} from '@site/src/components/Ablauf';
+import BildText from '@site/src/components/BildText';
 import Embed from '@site/src/components/Embed';
 import Menueweg from '@site/src/components/Menueweg';
 import Unterseiten from '@site/src/components/Unterseiten';
@@ -17,6 +18,7 @@ export default {
   ...MDXComponents,
   Ablauf,
   Schritt,
+  BildText,
   Embed,
   Menueweg,
   Unterseiten,

@@ -41,6 +41,7 @@ für Onboarding und Testing Zwecke
 - [Roaming](/funktionen/roaming)
 - [Statistiken](/funktionen/statistiken)
 - [Automatische Auszahlung](/funktionen/automatische-auszahlung)
+- [Kreditkartenterminal](/drittsysteme/kreditkartenterminal)
 
 </Kachel>
 

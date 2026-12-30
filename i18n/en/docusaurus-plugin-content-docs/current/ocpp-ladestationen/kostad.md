@@ -16,33 +16,33 @@ sidebar_label: 'Kostad'
 
 ## Backend integration guide
 
-Kostad stations can be integrated into the eCarUp billing system in just a few steps. Once installed in your account, you can easily define the terms of use for your stations yourself (prices, users, available times, etc.). You decide who can charge, when, and at what price. 
+Kostad stations can be integrated into the eCarUp billing system in just a few steps. Once installed in your account, you can easily define the terms of use for your stations yourself (prices, users, available times, etc.). You decide who can charge, when and at what price. 
 
 - Prerequisite for [integration via OCPP](/stationsbetreiber/inbetriebnahme-ocpp-station)
 
 - Configuration in the [web portal for station operators](/stationsbetreiber/webportal)
 
-- Learn more about our [premium functions](/funktionen) here
+- Learn more here about our [Premium features](/funktionen)
 
-### Integration of OCPP stations
+### Integrating OCPP stations
 
-1.  Make sure your charging stations are installed and your PC or phone is connected to the same network as the charging station.
+1.  Make sure that your charging stations are installed and that your PC or mobile phone is connected to the same network as the charging station.
 
 2.  Open the [eCarUp web portal](https://admin.ecarup.com/authentication/login) and log in with your account details.
 
-3.  In the menu on the left, click the "Stationen" tab ("Stations").
+3.  In the menu on the left, click the "Stations" ("Stationen") tab.
 
 4.  Select the "OCPP" tab.
 
 5.  Copy the URL to the clipboard.
 
-6.  Go to the web interface of the desired station and paste the copied URL.
+6.  Go to the web interface of the station you want and paste the copied URL.
 
-## Integration of the Kostad DC wallbox (CPC20)
+## Connecting the Kostad DC Wallbox (CPC20)
 
-1.  Log in to the service menu. Please take the user name and password from the operating manual. 
+1.  Log in to the service menu. You can find the username and password in the operating manual. 
 
-2.  ⚠️ Important: the station must communicate with the internet (LAN, WLAN, etc.)
+2.  ⚠️ Important: the station must be able to communicate with the internet (LAN, WLAN, etc.)
 
 ![Kostad – Figure 4](/img/ocpp-ladestationen-kostad/04.png)
 
@@ -54,19 +54,19 @@ Kostad stations can be integrated into the eCarUp billing system in just a few s
 
 5\. HTTPString: api/OCPP/................/
 
-6. Please check again: no spaces anywhere and a / at the end 
+6. Please double-check: no spaces anywhere and a / at the end 
 
-7\. Apply the connection data; if the connection is successful, the status is "green".
+7\. Apply the connection data; if the connection is successful, the status is "Green".
 
 ![Kostad – Figure 5](/img/ocpp-ladestationen-kostad/05.png)
 
 <div className="row">
 <div className="col col--8">
 
-Please also note the following setting: "Betreibereinstellungen 1" ("Operator settings 1")
+Please also note the following setting: "Operator settings 1" ("Betreibereinstellungen 1")
 
-- If authentication is to take place via eCarUp (app or RFID card), you must switch 
-    Authentifikation ("Authentication") to OCPP.
+- If authentication is to take place via eCarUp (app or RFID card), you must switch
+    Authentication to OCPP.
 
 </div>
 <div className="col col--4 text--center">
@@ -80,7 +80,7 @@ Please also note the following setting: "Betreibereinstellungen 1" ("Operator se
 
 ![Kostad – Figure 7](/img/ocpp-ladestationen-kostad/07.png)
 
-Integration of these systems is carried out by:
+These systems are integrated by:
 
  Kostad Schweiz AG. 
 
@@ -92,14 +92,16 @@ Integration of these systems is carried out by:
 
 ![Kostad – Figure 8](/img/ocpp-ladestationen-kostad/08.png)
 
-## Advanced settings via maintenance tool (eCarUp Premium)
+## Advanced settings via the maintenance tool (eCarUp Premium)
 
-The upload interval of the meter values can vary from station to station. We recommend an interval between 30-60s. Only then can we better calculate and display the current charging power in the app. 
+The upload interval of the meter values can vary from station to station. We recommend an interval of 30-60s. This is the only way we can better calculate and display the current charging power in the app. 
 
 You can change this as follows:
 
 1.  Get Configuration (to read out what is programmed)
 
 2.  Change Configuration (to overwrite the value)
+
+![Kostad – Figure 9](/img/ocpp-ladestationen-kostad/09.png)
 
 ![Kostad – Figure 10](/img/ocpp-ladestationen-kostad/10.png)

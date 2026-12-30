@@ -33,6 +33,10 @@ Weitere Infos zur Preisgestaltung findest du hier auf unserer Webseite. [Homepag
 </div>
 </div>
 
+<BildText bildRechts>
+
+![Lizenzen – Abbildung 2](/img/stationsbetreiber-lizenzen/02.png)
+
 - Sofern nicht bereits geschehen, füge bitte eine Zahlungsmethode und deine Adresse hinzu.
 
 - Wähle die gewünschte Laufzeit (Monatlich oder Jährlich).
@@ -47,7 +51,7 @@ Weitere Infos zur Preisgestaltung findest du hier auf unserer Webseite. [Homepag
 
 ⚠️Hinweis: Bitte logge dich aus und wieder ein, damit die neuen Funktionen verfügbar sind.
 
-![Lizenzen – Abbildung 2](/img/stationsbetreiber-lizenzen/02.png)
+</BildText>
 
 ## Lizenzen zum bestehenden Abo hinzufügen
 

@@ -1,12 +1,12 @@
 ---
 title: 'Licenses'
 slug: '/stationsbetreiber/lizenzen'
-description: 'The eCarUp licenses can be obtained in two ways.'
+description: 'eCarUp licenses can be obtained in two ways.'
 sidebar_label: 'Licenses'
 ---
 ## General information
 
-The eCarUp licenses can be obtained in two ways.
+eCarUp licenses can be obtained in two ways.
 
 - Purchase them by credit card directly in the web portal.
 
@@ -19,7 +19,7 @@ You can find more information on pricing here on our website. [Homepage](https:/
 <div className="row">
 <div className="col col--8">
 
-- Log in to the web portal and navigate to Account --> Licenses (Account --> Lizenzen).
+- Log in to the web portal and navigate to Account (Account) --> Licenses (Lizenzen).
 
 - If the stations are already installed, you can note the number of connectors to be licensed under Overview (Übersicht).
 
@@ -33,11 +33,15 @@ You can find more information on pricing here on our website. [Homepage](https:/
 </div>
 </div>
 
+<BildText bildRechts>
+
+![Licenses – Figure 2](/img/stationsbetreiber-lizenzen/02.png)
+
 - If you have not already done so, please add a payment method and your address.
 
 - Select the desired term (Monthly (Monatlich) or Yearly (Jährlich)).
 
-- Enter the number of connectors. Note that all connectors must be licensed. A mixed form (Free and Premium) is not possible.
+- Enter the number of connectors. Note that all connectors must be licensed. A mixed setup (Free and Premium) is not possible.
 
 - Accept the terms of use.
 
@@ -47,11 +51,11 @@ You can find more information on pricing here on our website. [Homepage](https:/
 
 ⚠️Note: Please log out and log back in so that the new features are available.
 
-![Licenses – Figure 2](/img/stationsbetreiber-lizenzen/02.png)
+</BildText>
 
 ## Adding licenses to an existing subscription
 
-- Log in to the web portal and navigate to Account --> Licenses (Account --> Lizenzen).
+- Log in to the web portal and navigate to Account (Account) --> Licenses (Lizenzen).
 
 - For the desired subscription, select the three dots on the right and click Add licenses (Lizenzen hinzufügen).
 
@@ -69,7 +73,7 @@ You can find more information on pricing here on our website. [Homepage](https:/
 
 ## Cancellation
 
-- Log in to the web portal and navigate to Account --> Licenses (Account --> Lizenzen).
+- Log in to the web portal and navigate to Account (Account) --> Licenses (Lizenzen).
 
 - For the desired subscription, select the three dots on the right and click Cancel (Kündigen).
 

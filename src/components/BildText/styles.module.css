@@ -1,0 +1,38 @@
+.bildText {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin: 1.5rem 0;
+}
+
+.bild > p,
+.text > :last-child {
+  margin-bottom: 0;
+}
+
+.bild img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.text > :first-child {
+  margin-top: 0;
+}
+
+/* Text links, Bild rechts — auf breiten Bildschirmen. */
+.bildRechts .bild {
+  order: 2;
+}
+
+/* Unterhalb der Docusaurus-Grenze für schmale Bildschirme: untereinander. */
+@media (max-width: 996px) {
+  .bildText {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bildRechts .bild {
+    order: 0;
+  }
+}

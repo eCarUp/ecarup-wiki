@@ -40,14 +40,31 @@ Rechtliche Angaben
 
 ## Privatperson
 
-Rechtliche Angaben
-
-- Bei Privatperson wähle Privatperson als Betreiber einer Ladestation bzw. Verantwortliche Partei für den Geldfluss welcher über eCarUp abgerechnet wird.
-
+<BildText bildRechts>
 
 ![Account verifizieren – Abbildung 2](/img/stationsbetreiber-account-verifizieren/02.png)
 
- Account Verifikation
+**Rechtliche Angaben**
+
+- Bei Privatperson wähle Privatperson als Betreiber einer Ladestation bzw. Verantwortliche Partei für den Geldfluss welcher über eCarUp abgerechnet wird.
+
+Folgende Angaben sind Pflichtfelder (mit * markiert):
+
+- Vorname und Nachname
+- Adresse mit Postleitzahl, Ort und Land
+- Geburtsdatum
+
+Wichtig: Name, Vorname und Adresse müssen genau mit deinem Ausweis bzw. Adressnachweis übereinstimmen. Welche Dokumente möglich sind, steht weiter unten.
+
+Klicke anschliessend auf Speichern.
+
+</BildText>
+
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 3](/img/stationsbetreiber-account-verifizieren/03.png)
+
+**Account Verifikation**
 
 - Sobald du die rechtlichen Angaben ausgefüllt hast, klicke bitte auf Verifizieren.
 
@@ -67,6 +84,7 @@ Rechtliche Angaben
 
 - Logge dich mit dem neu geöffneten Fenster noch einmal ein. Es ist wichtig, dass du das neu geöffnete Fenster verwendest.
 
+</BildText>
 
 Auszahlung
 
@@ -82,8 +100,6 @@ Verifikation abschliessen.
 - Logge dich nach einem Tag nochmals ein und prüfen unter Account --> Übersicht ob "Ladevorgänge und Auszahlung möglich" erscheint.
 
 
-![Account verifizieren – Abbildung 3](/img/stationsbetreiber-account-verifizieren/03.png)
-
 ![Account verifizieren – Abbildung 4](/img/stationsbetreiber-account-verifizieren/04.png)
 
 ![Account verifizieren – Abbildung 5](/img/stationsbetreiber-account-verifizieren/05.png)
@@ -92,7 +108,11 @@ Verifikation abschliessen.
 
 Bei späteren Auszahlungen übermittelt Stripe der Bank den Namen und Vornamen aus den rechtlichen Angaben. Einige Banken prüfen, ob diese mit dem Kontoinhaber bzw. Vollmachthaber übereinstimmen. Wir empfehlen, dies spätestens bei einer fehlgeschlagenen Auszahlung zu prüfen.
 
-Rechtliche Angaben
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 6](/img/stationsbetreiber-account-verifizieren/06.png)
+
+**Rechtliche Angaben**
 
 - Bei STWEG wähle Privatperson als Betreiber einer Ladestation bzw. Verantwortliche Partei für den Geldfluss welcher über eCarUp abgerechnet wird. 
 
@@ -119,7 +139,13 @@ Die Bewirtschaftung liegt in den Händen der Immobilienverwaltung 
 
 Hinweis: Es kann beim Auszahlungsbeleg eine Notiz (Kommission) verfasst werden. Mehr Infos findest Du hier: Kommentarfeld
 
- Account Verifikation
+</BildText>
+
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 7](/img/stationsbetreiber-account-verifizieren/03.png)
+
+**Account Verifikation**
 
 - Sobald du die rechtlichen Angaben ausgefüllt hast, klicke bitte auf Verifizieren.
 
@@ -139,6 +165,7 @@ Hinweis: Es kann beim Auszahlungsbeleg eine Notiz (Kommission) verfasst werden. 
 
 - Logge dich mit dem neu geöffneten Fenster noch einmal ein. Es ist wichtig, dass du das neu geöffnete Fenster verwendest.
 
+</BildText>
 
 Auszahlung
 
@@ -154,17 +181,17 @@ Verifikation abschliessen.
 - Logge dich nach einem Tag nochmals ein und prüfen unter Account --> Übersicht ob "Ladevorgänge und Auszahlung möglich" erscheint.
 
 
-![Account verifizieren – Abbildung 6](/img/stationsbetreiber-account-verifizieren/06.png)
-
-![Account verifizieren – Abbildung 7](/img/stationsbetreiber-account-verifizieren/03.png)
-
 ![Account verifizieren – Abbildung 8](/img/stationsbetreiber-account-verifizieren/04.png)
 
 ![Account verifizieren – Abbildung 9](/img/stationsbetreiber-account-verifizieren/05.png)
 
 ## Unternehmen
 
-Rechtliche Angaben
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 10](/img/stationsbetreiber-account-verifizieren/10.png)
+
+**Rechtliche Angaben**
 
 - Bei Unternehmen auf Rechtliche Angaben bearbeiten wählen.
 
@@ -184,8 +211,13 @@ Rechtliche Angaben
 
 - Klicke auf Speichern
 
+</BildText>
 
-![Account verifizieren – Abbildung 10](/img/stationsbetreiber-account-verifizieren/10.png)
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 11](/img/stationsbetreiber-account-verifizieren/11.png)
+
+**Vertreter**
 
 - Als Firma musst du zusätzlich einen Vertreter des Accounts hinzufügen. Hier ist es am einfachsten, die Person die im Handelsregister hinterlegt ist zu registrieren, da in diesem Fall weniger Dokumente eingefordert werden.
 
@@ -195,10 +227,13 @@ Rechtliche Angaben
 
 - Klicke auf speichern
 
+</BildText>
 
-![Account verifizieren – Abbildung 11](/img/stationsbetreiber-account-verifizieren/11.png)
+<BildText bildRechts>
 
- Account Verifikation
+![Account verifizieren – Abbildung 12](/img/stationsbetreiber-account-verifizieren/12.png)
+
+**Account Verifikation**
 
 - Stripe gleicht Ihre Eingaben im Hintergrund vollautomatisch mit den nationalen Handelsregistern ab
 
@@ -240,6 +275,7 @@ Tipp für Aktiengesellschaften (AG): Da Aktionäre im Schweizer Handelsregister 
 
 - Logge dich mit dem neu geöffneten Fenster noch einmal ein. Es ist wichtig, dass du das neu geöffnete Fenster verwendest.
 
+</BildText>
 
 Auszahlung
 
@@ -255,15 +291,17 @@ Verifikation abschliessen.
 - Logge dich nach einem Tag nochmals ein und prüfen unter Account --> Übersicht ob "Ladevorgänge und Auszahlung möglich" erscheint.
 
 
-![Account verifizieren – Abbildung 12](/img/stationsbetreiber-account-verifizieren/12.png)
-
 ![Account verifizieren – Abbildung 13](/img/stationsbetreiber-account-verifizieren/04.png)
 
 ![Account verifizieren – Abbildung 14](/img/stationsbetreiber-account-verifizieren/05.png)
 
 ## Regierungsstellen / Behörden (Kantone, Einwohnergemeinden)
 
-Rechtliche Angaben
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 15](/img/stationsbetreiber-account-verifizieren/10.png)
+
+**Rechtliche Angaben**
 
 - Bei Regierungsstellen / Behörden wird bei Art des Kontos einrichten Firma gewählt.
 
@@ -277,31 +315,33 @@ Rechtliche Angaben
 
 - Klicke auf Speichern
 
+</BildText>
 
-![Account verifizieren – Abbildung 15](/img/stationsbetreiber-account-verifizieren/10.png)
-
-- Vertreter
-
-    - Als Regierungsstellen / Behörden musst du zusätzlich einen Vertreter des Accounts hinzufügen. Dies kann jene Person sein oder auch z.B ein Vorstand.
-
-    - Achte hierbei darauf. dass die Angaben wahrheitsgetreu ausgefüllt werden. 
-
-    - Die Adresse muss die private Adresse des Vertreters sein und nicht die Firmenadresse.
-
-    - Klicke auf speichern
-
-- Zusätliche Inhabe (> 25%)
-
-    - Nicht ausfüllen
-
-- Speichern
-
-
-
+<BildText bildRechts>
 
 ![Account verifizieren – Abbildung 16](/img/stationsbetreiber-account-verifizieren/16.png)
 
- Account Verifikation
+**Vertreter**
+
+- Als Regierungsstellen / Behörden musst du zusätzlich einen Vertreter des Accounts hinzufügen. Dies kann jene Person sein oder auch z.B ein Vorstand.
+
+- Achte hierbei darauf. dass die Angaben wahrheitsgetreu ausgefüllt werden. 
+
+- Die Adresse muss die private Adresse des Vertreters sein und nicht die Firmenadresse.
+
+- Klicke auf speichern
+
+- Zusätzliche Inhaber (> 25 %): nicht ausfüllen
+
+- Speichern
+
+</BildText>
+
+<BildText bildRechts>
+
+![Account verifizieren – Abbildung 17](/img/stationsbetreiber-account-verifizieren/12.png)
+
+**Account Verifikation**
 
 - Sobald du die rechtlichen Angaben ausgefüllt hast, klicke bitte auf Verifizieren.
 
@@ -313,8 +353,7 @@ Rechtliche Angaben
 
 - Anschliessend musst du dich nochmals im eCarUp Konto einloggen.
 
-
-![Account verifizieren – Abbildung 17](/img/stationsbetreiber-account-verifizieren/12.png)
+</BildText>
 
 Dokumentation nachreichen
 
@@ -364,49 +403,39 @@ Die Verifikation ist abgeschlossen wenn "Ladevorgänge und Auszahlung möglich" 
 
 ## Folgende Dokumente können für eine erfolgreiche Verifizierung verwendet werden
 
-Dokumente für die Identitätsprüfung
+### Identitätsprüfung
 
-(ein Dokument genügt jeweils)
+Ein Dokument genügt. Stelle sicher, dass Vorname und Nachname 1:1 mit dem eingereichten Dokument übereinstimmen.
 
-Stelle sicher, dass die Identität, der Vorname und der Nachname 1:1 mit dem eingereichten Dokument übereinstimmen.
+| Dokument |
+| --- |
+| Reisepass |
+| Führerschein |
+| Identitätskarte (Scans von Vorder- und Rückseite erforderlich) |
+| Aufenthaltsbewilligung |
 
-- Reisepass / Passport
+### Adressprüfung
 
-- Führerschein / Driver license
+Ein Dokument genügt. Stelle sicher, dass die Adresse 1:1 mit dem eingereichten Dokument übereinstimmt.
 
-- Identitätskarte / ID- Card (Scans von Vorder- und Rückseite sind erforderlich)
+| Dokument |
+| --- |
+| Wohnsitzbestätigung |
+| Rechnung von Energieversorgern |
+| Kontoauszug |
+| Offizielles Schreiben einer Behörde |
 
-- Aufenthaltsbewilligung / Residence permit
+### Unternehmensdokumente
 
+Ein Dokument genügt.
 
-Dokumente für die Adressprüfung
-
-(ein Dokument genügt jeweils)
-
-Stelle sicher, dass die Adresse 1:1 mit dem eingereichten Dokument übereinstimmen.
-
-- Wohnsitzbestätigung / Residence certificate
-
-- Rechnung von Energieversorgern /  Utility Bill
-
-- Kontoauszug  / Statement from a financial institution
-
-- Offizielles Schreiben einer Behörde / Government issued letter
-
-
-Unternehmensdokumente
-
-(ein Dokument genügt jeweils)
-
-- MwSt-Registrierung / VAT Registration
-
-- Gründungsurkunde  / Articles of incorporation
-
-- Jahresabschluss / Financial statement
-
-- Handelsregistereintrag / Commercial register entry
-
-- Handelsregisterauszug / Commercial register extract
+| Dokument |
+| --- |
+| MwSt-Registrierung |
+| Gründungsurkunde |
+| Jahresabschluss |
+| Handelsregistereintrag |
+| Handelsregisterauszug |
 
 
 ## Meldungen zur Verifikation

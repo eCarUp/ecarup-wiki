@@ -4,7 +4,7 @@ slug: '/funktionen'
 description: 'Il backend eCarUp è composto da un''app di ricarica gratuita e da un portale web.'
 sidebar_label: 'Funzioni'
 ---
-Il backend eCarUp è composto da un''[app di ricarica gratuita](https://web.ecarup.com/elektroauto-lade-app/) e da un portale web. Il gestore della stazione decide autonomamente chi può caricare alla propria stazione di ricarica, quando e a quale prezzo. Un elenco di tutte le stazioni di ricarica compatibili è disponibile sul nostro sito web alla voce [E-Ladestationen](https://web.ecarup.com/e-ladestationen/).
+Il backend eCarUp è composto da un'[app di ricarica gratuita](https://web.ecarup.com/elektroauto-lade-app/) e da un portale web. Il gestore della stazione decide autonomamente chi può ricaricare presso la sua stazione di ricarica, quando e a quale prezzo. Un elenco di tutte le stazioni di ricarica compatibili è disponibile sul nostro sito web alla pagina [Stazioni di ricarica elettrica](https://web.ecarup.com/e-ladestationen/).
 
 {/* Die beiden Lizenzen stehen nebeneinander, damit sich ihr Umfang
     vergleichen lässt. Auf dem Telefon rücken sie von selbst untereinander. */}
@@ -13,19 +13,19 @@ Il backend eCarUp è composto da un''[app di ricarica gratuita](https://web.ecar
 
 <Kachel titel="eCarUp Free" gross>
 
-per onboarding e scopi di test
+per scopi di onboarding e test
 
 - Definire i prezzi
 - Stabilire gli orari di apertura
-- Monitorare in tempo reale lo stato e l'utilizzo
-- Conteggio delle ricariche
-- Gestione semplice degli utenti
+- Monitorare in tempo reale stato e utilizzo
+- Conteggiare le ricariche
+- Gestione utenti semplice
 
 </Kachel>
 
 <Kachel titel="eCarUp Premium" gross hervorgehoben>
 
-Licenza decennale per punto di ricarica
+Licenza di 10 anni per punto di ricarica
 
 - [Importazione dati ogni 15 minuti](/funktionen/15-minuten-datenimport)
 - [Log OCPP](/funktionen/wartung/ocpp-logs)
@@ -37,10 +37,11 @@ Licenza decennale per punto di ricarica
 - [Piani tariffari](/funktionen/preisplaene)
 - [Report](/funktionen/reports)
 - [Ruoli e diritti](/funktionen/rollen-rechte)
-- [Esportazione automatica (utenti)](/funktionen/auto-export-user)
+- [Esportazione automatica (utente)](/funktionen/auto-export-user)
 - [Roaming](/funktionen/roaming)
 - [Statistiche](/funktionen/statistiken)
 - [Pagamento automatico](/funktionen/automatische-auszahlung)
+- [Terminale per carte di credito](/drittsysteme/kreditkartenterminal)
 
 </Kachel>
 

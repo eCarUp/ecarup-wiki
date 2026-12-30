@@ -8,20 +8,20 @@ sidebar_label: 'Licenze'
 
 Le licenze eCarUp possono essere acquistate in due modi.
 
-- Con carta di credito, direttamente nel portale web.
+- Con carta di credito direttamente nel portale web.
 
-- Tramite fattura, se desideri acquistare licenze decennali. Se hai domande, rivolgiti al tuo partner di installazione o scrivi a [verkauf@ecarup.com](mailto:verkauf@ecarup.com). 
+- Con fattura, se desideri acquistare licenze decennali. Se hai domande, rivolgiti al tuo partner di installazione o scrivi a [verkauf@ecarup.com](mailto:verkauf@ecarup.com). 
 
-Trovi maggiori informazioni sui prezzi qui, sul nostro sito web. [Homepage](https://web.ecarup.com/preise-ladestationen-backend/).
+Trovi maggiori informazioni sui prezzi qui sul nostro sito web. [Homepage](https://web.ecarup.com/preise-ladestationen-backend/).
 
 ## Primo ordine
 
 <div className="row">
 <div className="col col--8">
 
-- Accedi al portale web e vai su Account --> Licenze (Lizenzen).
+- Accedi al portale web e vai su Account --> Licenze (Account --> Lizenzen).
 
-- Se le stazioni sono già installate, in Panoramica (Übersicht) puoi annotarti il numero di connettori da licenziare.
+- Se le stazioni sono già installate, puoi annotarti in Panoramica (Übersicht) il numero di connettori da concedere in licenza.
 
 - Seleziona Acquista licenza (Lizenz kaufen).
 
@@ -33,11 +33,15 @@ Trovi maggiori informazioni sui prezzi qui, sul nostro sito web. [Homepage](http
 </div>
 </div>
 
-- Se non l'hai ancora fatto, aggiungi un metodo di pagamento e il tuo indirizzo.
+<BildText bildRechts>
+
+![Licenze – Figura 2](/img/stationsbetreiber-lizenzen/02.png)
+
+- Se non l'hai già fatto, aggiungi un metodo di pagamento e il tuo indirizzo.
 
 - Seleziona la durata desiderata (Mensile (Monatlich) o Annuale (Jährlich)).
 
-- Inserisci il numero di connettori (prese). Tieni presente che tutti i connettori devono essere licenziati. Una forma mista (Free e Premium) non è possibile.
+- Inserisci il numero di connettori (Connectoren). Tieni presente che tutti i connettori devono essere concessi in licenza. Una forma mista (Free e Premium) non è possibile.
 
 - Accetta le condizioni d'uso.
 
@@ -47,13 +51,13 @@ Trovi maggiori informazioni sui prezzi qui, sul nostro sito web. [Homepage](http
 
 ⚠️Nota: esci e accedi di nuovo, affinché le nuove funzioni siano disponibili.
 
-![Licenze – Figura 2](/img/stationsbetreiber-lizenzen/02.png)
+</BildText>
 
 ## Aggiungere licenze a un abbonamento esistente
 
-- Accedi al portale web e vai su Account --> Licenze (Lizenzen).
+- Accedi al portale web e vai su Account --> Licenze (Account --> Lizenzen).
 
-- Nell'abbonamento desiderato, seleziona i tre puntini a destra e clicca su Aggiungi licenze (Lizenzen hinzufügen).
+- Nell'abbonamento desiderato seleziona a destra i tre puntini e clicca su Aggiungi licenze (Lizenzen hinzufügen).
 
 - Inserisci la quantità aggiuntiva.
 
@@ -69,10 +73,10 @@ Trovi maggiori informazioni sui prezzi qui, sul nostro sito web. [Homepage](http
 
 ## Disdetta
 
-- Accedi al portale web e vai su Account --> Licenze (Lizenzen).
+- Accedi al portale web e vai su Account --> Licenze (Account --> Lizenzen).
 
-- Nell'abbonamento desiderato, seleziona i tre puntini a destra e clicca su Disdici (Kündigen).
+- Nell'abbonamento desiderato seleziona a destra i tre puntini e clicca su Disdici (Kündigen).
 
-- Dopo la data di scadenza le licenze non vengono rinnovate automaticamente e restano attive fino a quel momento. Esci e accedi di nuovo per verificare che lo stato sia passato a "Disdetto" ("Gekündigt").
+- Dopo la data di scadenza le licenze non vengono rinnovate automaticamente e restano attive fino a quel momento. In seguito esci e accedi di nuovo per verificare che lo stato sia passato a "Disdetto" ("Gekündigt").
 
 ![Licenze – Figura 4](/img/stationsbetreiber-lizenzen/03.png)
